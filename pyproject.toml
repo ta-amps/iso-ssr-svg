@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "iso-ssr-svg"
+version = "0.1.0"
+description = "Pure-Python deterministic True 30-deg Isometric and 2:1 Dimetric SSR SVG renderer with exact 3D overlap DAG topological sorting, cyclic occlusion detection, and semantic diff styling."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+authors = [{ name = "ta-amps" }]
+keywords = ["isometric", "dimetric", "svg", "ssr", "painters-algorithm", "topological-sort", "diagrams"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Topic :: Multimedia :: Graphics",
+]
+
+[project.scripts]
+iso-ssr-svg = "iso_ssr_svg.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["iso_ssr_svg*"]
